@@ -5,3 +5,5 @@
 # API and dev tools
 * http://wowprogramming.com/ (outdated)
 * https://www.townlong-yak.com/
+* http://wowwiki.wikia.com/wiki/API_change_summaries
+* [Battle for Azeroth Addon Changes](https://us.battle.net/forums/en/wow/topic/20762318007)
